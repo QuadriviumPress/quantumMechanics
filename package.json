@@ -30,9 +30,9 @@
     "figures": "python3 scripts/generate_figures.py && python3 scripts/generate_figures_05_12.py"
   },
   "devDependencies": {
-    "mystmd": "1.14.0",
+    "fflate": "^0.8.2",
+    "mystmd": "1.15.0",
     "sharp": "0.35.5",
-    "yaml": "2.9.1",
-    "fflate": "^0.8.2"
+    "yaml": "2.9.1"
   }
 }
