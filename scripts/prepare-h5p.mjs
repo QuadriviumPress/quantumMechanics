@@ -14,6 +14,8 @@ const OMIT_DIRECTORIES = new Set( [
 const OMIT_FILES = new Set( [
   '.eslintignore', '.eslintrc', '.eslintrc.js', '.eslintrc.json',
   '.prettierignore', '.prettierrc', '.prettierrc.json',
+  '.babelrc', '.babelrc.js', '.babelrc.json', '.h5pignore',
+  '.travis.yml', '.jshintrc', '.gitmodules',
   'package-lock.json', 'package.json', 'pnpm-lock.yaml', 'yarn.lock'
 ] );
 
@@ -96,6 +98,10 @@ function shouldDeployLibraryFile( relative ) {
   if ( parts.some( part => OMIT_DIRECTORIES.has( part.toLowerCase() ) ) ) return false;
   const basename = parts.at( -1 );
   if ( OMIT_FILES.has( basename.toLowerCase() ) ) return false;
+  // MyST's content server ignores dotfiles (Express default), so prerender 404s
+  // on paths like `.babelrc` or H5P's `.en.json`. English UI strings ship in the
+  // library JS; other locales keep non-dotted `language/*.json` files.
+  if ( basename.startsWith( '.' ) ) return false;
   if ( /^(?:webpack|rollup|vite|babel|eslint|prettier)\.config\./i.test( basename ) ) return false;
   if ( /\.map$/i.test( basename ) ) return false;
   if ( /\.(?:md|markdown)$/i.test( basename ) && !/^licen[cs]e/i.test( basename ) ) return false;
