@@ -9,5 +9,7 @@
   "required": [
     "animations/lib/animlib.js",
     "h5p/embed.html"
-  ]
+  ],
+  "maxWebBytes": 7000000,
+  "maxExportBytes": 100000000
 }

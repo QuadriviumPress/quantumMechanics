@@ -54,8 +54,10 @@ project:
     - rule: doi-link-valid
       severity: ignore
     - id: tex-renders
+      paths: ["chapters/*.md"]
       severity: warn
     - id: docx-renders
+      paths: ["chapters/*.md"]
       severity: warn
     # The downloads below are build artifacts. They exist in CI, which builds
     # the exports before the site, but not in a fresh clone or during
@@ -154,6 +156,8 @@ site:
   template: book-theme
   title: Quantum Mechanics
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/quantumMechanics/blob/main/SOURCES.md
   actions:
