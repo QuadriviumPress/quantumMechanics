@@ -1,6 +1,7 @@
 {
   "search": {
-    "ch-01-stern-gerlach": true
+    "ch-01-stern-gerlach": true,
+    "sources": false
   },
   "staticDirs": [
     "animations",
