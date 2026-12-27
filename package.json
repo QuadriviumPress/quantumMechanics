@@ -17,7 +17,7 @@
     "prebuild": "npm run check:toolchain && npm run h5p:prepare",
     "build": "myst build --html && node scripts/setup-pwa.mjs",
     "precheck": "npm run check:toolchain",
-    "verify": "npm run h5p:prepare && python3 scripts/verify_book.py && npm run check:project && npm test",
+    "verify": "node scripts/verify-myst.mjs && npm run h5p:prepare && python3 scripts/verify_book.py && npm run check:project && npm test",
     "check": "npm run verify && myst build --html --strict --check-links",
     "check:figures": "scripts/check-figures.sh",
     "check:project": "node scripts/validate-project.mjs",
@@ -30,9 +30,9 @@
     "figures": "python3 scripts/generate_figures.py && python3 scripts/generate_figures_05_12.py"
   },
   "devDependencies": {
-    "fflate": "^0.8.4",
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
-    "yaml": "2.9.1"
+    "yaml": "2.9.1",
+    "fflate": "0.8.4"
   }
 }

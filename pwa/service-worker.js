@@ -2,7 +2,8 @@ const base = new URL(self.registration.scope);
 const VERSION = 'v2';
 // CacheStorage is shared by every application on this origin, including books
 // installed under other paths. Never read or remove another scope's caches.
-const CACHE_PREFIX = `quantum-mechanics:${encodeURIComponent(base.href)}:`;
+const bookSlug = 'quantum-mechanics';
+const CACHE_PREFIX = `${bookSlug}:${encodeURIComponent(base.href)}:`;
 const STATIC_CACHE = `${CACHE_PREFIX}static-${VERSION}`;
 const PAGE_CACHE = `${CACHE_PREFIX}pages-${VERSION}`;
 const scoped = (path = '') => new URL(path, base).toString();

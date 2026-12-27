@@ -1,4 +1,3 @@
-# Deploy the MyST HTML site to GitHub Pages via Bindery.
 name: Deploy MyST to GitHub Pages
 
 on:
