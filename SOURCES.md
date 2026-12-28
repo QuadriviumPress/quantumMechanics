@@ -16,7 +16,7 @@ and adaptation.
 
 Interactive figures embed simulations hosted by their authors, in an iframe,
 with a caption link back to the running simulation; no simulation code is
-copied into this repository. See [`plugins/README.md`](plugins/README.md) for
+copied into this repository. See [`plugins/README.md`](https://github.com/QuadriviumPress/quantumMechanics/blob/main/plugins/README.md) for
 how the `{phet}`, `{openlyceum}`, and `{phet-legacy}` directives work. Two
 suppliers are used, both of which require attribution and receive it through
 that link:

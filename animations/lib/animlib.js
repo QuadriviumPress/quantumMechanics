@@ -2,7 +2,7 @@
  * @fileoverview Shared runtime for the book's looping figure animations.
  *
  * Each animation is a small standalone HTML page under `animations/`, embedded
- * on the website by the `{animation}` directive (`plugins/animation.mjs`) and
+ * on the website by the `{animation}` directive (`myst-media/animation.mjs`) and
  * replaced by the matching static SVG everywhere else (PDF, DOCX, print). This
  * module supplies the pieces every one of those pages needs: canvas setup at
  * device pixel ratio, a play/pause animation loop that starts paused for

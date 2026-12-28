@@ -22,6 +22,12 @@ How can a mathematical theory predict the probabilities of individual outcomes
 while making precise, testable predictions for an ensemble of experiments?
 :::
 
+## Start reading
+
+Begin with [Stern–Gerlach experiments](chapters/ch-01-stern-gerlach.md).
+Predict the outcome of each concept check before reading the explanation.
+After the summary, try the exercises before consulting any selected guidance.
+
 ## Who this book is for
 
 The intended reader has completed introductory mechanics and electromagnetism,
