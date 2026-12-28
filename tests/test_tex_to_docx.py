@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-spec = importlib.util.spec_from_file_location("converter", Path(__file__).resolve().parents[1] / "scripts/tex-to-docx.py")
+spec = importlib.util.spec_from_file_location("converter", Path(__file__).resolve().parents[1] / "node_modules/@quadriviumpress/myst-tools/tex_to_docx.py")
 converter = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(converter)
 

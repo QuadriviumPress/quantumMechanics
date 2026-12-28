@@ -1,4 +1,4 @@
-# Pin the renderer because Matplotlib versions change SVG geometry and metadata.
+# Bindery renderer pins
 matplotlib==3.11.2
 numpy==2.5.5
 contourpy==1.4.0
@@ -9,3 +9,5 @@ packaging==26.4
 pyparsing==3.3.4
 python-dateutil==4.0.0
 six==1.17.0
+# End Bindery renderer pins
+pillow==13.0.0
