@@ -26,17 +26,17 @@ project:
     - MyST Markdown
   plugins:
     # Locally authored looping canvas figures with static print fallbacks.
-    - plugins/animation.mjs
+    - node_modules/@quadriviumpress/myst-media/animation.mjs
     # Privacy-conscious YouTube/Vimeo embeds with poster fallbacks and links.
-    - plugins/video.mjs
+    - node_modules/@quadriviumpress/myst-media/video.mjs
     # Self-hosted chapter-review activities, packaged into a minimal static
     # runtime at build time; see h5p/README.md.
-    - plugins/h5p.mjs
-    - plugins/simulation.mjs
+    - node_modules/@quadriviumpress/myst-media/h5p.mjs
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
     # Rewrites exercises, solutions, margin notes and dropdowns into nodes the
     # LaTeX/DOCX renderers understand. Inert unless MYST_PRINT is set, so the
-    # website build is untouched; see plugins/export.mjs.
-    - plugins/export.mjs
+    # website build is untouched; see myst-media/export.mjs.
+    - node_modules/@quadriviumpress/myst-media/export.mjs
   # The animation and h5p directives use stable same-origin iframe URLs. MyST
   # would otherwise content-hash these standalone HTML modules and break
   # imports.
@@ -44,7 +44,7 @@ project:
     - animations
     - .generated/h5p
   # The media directives emit a website iframe beside a static print fallback.
-  # plugins/export.mjs strips the iframe before the tex renderer sees it, but a
+  # myst-media/export.mjs strips the iframe before the tex renderer sees it, but a
   # stray one must not fail the build.
   error_rules:
     # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the

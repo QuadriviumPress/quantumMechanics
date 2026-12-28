@@ -3,7 +3,7 @@
 Static files only. No h5p.com account, no self-hosted H5P server (WordPress,
 Drupal, Moodle), no database. A question is a folder of JSON; the player is a
 vendored JavaScript library; `embed.html` glues the two together in an iframe.
-`plugins/h5p.mjs` documents the MyST-facing side of this; this file documents
+`myst-media/h5p.mjs` documents the MyST-facing side of this; this file documents
 the content itself. The contents of this directory are **authoring inputs**, not
 the directory shipped verbatim to readers.
 
