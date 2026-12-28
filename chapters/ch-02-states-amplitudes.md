@@ -4,6 +4,12 @@ title: States and Probability Amplitudes
 
 # States and probability amplitudes
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-02-summary) · [Exercises](#review-02-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1056,6 +1062,7 @@ coordinates, while $V_{\mathbf n}^\dagger$ performs the reverse change,
 from old coordinates to new. Keeping those two directions of conversion
 straight prevents a common basis-change error.
 
+(review-02-summary)=
 ## Summary
 
 - A ket is an abstract state vector; its column depends on the chosen basis.
@@ -1076,6 +1083,7 @@ straight prevents a common basis-change error.
 - Coherent routes are multiplied along each route and added across
   indistinguishable alternatives before the Born rule is applied.
 
+(review-02-exercises)=
 ## Exercises
 
 Exercises 1–7 establish the core notation and probability skills, 8–14

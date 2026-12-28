@@ -183,8 +183,8 @@ a {
 
 /*
  * Styles for interactive-media directives: {simulation}, {openlyceum}, and
- * {phet} from plugins/simulation.mjs, {animation} from plugins/animation.mjs,
- * {video} from plugins/video.mjs, and {h5p} from plugins/h5p.mjs. Merged here
+ * {phet} from myst-media/simulation.mjs, {animation} from myst-media/animation.mjs,
+ * {video} from myst-media/video.mjs, and {h5p} from myst-media/h5p.mjs. Merged here
  * rather than kept as a separate stylesheet because `site.options.style`
  * accepts only one file.
  *
