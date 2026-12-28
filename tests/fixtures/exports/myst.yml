@@ -1,0 +1,18 @@
+version: 1
+project:
+  title: Export regression fixture
+  authors:
+    - name: Quantum Mechanics
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/smoke.pdf
+      articles:
+        - file: chapter.md
+          level: 0
+  toc:
+    - file: chapter.md

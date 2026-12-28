@@ -23,3 +23,15 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
+    # Pinned by the renderer profile in Bindery.
+    ignore:
+      - dependency-name: matplotlib
+      - dependency-name: numpy
+      - dependency-name: contourpy
+      - dependency-name: cycler
+      - dependency-name: fonttools
+      - dependency-name: kiwisolver
+      - dependency-name: packaging
+      - dependency-name: pyparsing
+      - dependency-name: python-dateutil
+      - dependency-name: six

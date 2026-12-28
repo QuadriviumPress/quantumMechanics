@@ -7,6 +7,10 @@ on:
       - 'scripts/generate_figures*.py'
       - 'requirements-figures.txt'
       - 'images/**'
+      - 'scripts/check-figures.sh'
+      - '.github/workflows/figures.yml'
+      - 'package-lock.json'
+      - '.nvmrc'
   workflow_dispatch:
 
 permissions:
@@ -18,14 +22,6 @@ concurrency:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: requirements-figures.txt
-      - run: python -m pip install -r requirements-figures.txt
-      - run: scripts/check-figures.sh
+    uses: QuadriviumPress/bindery/.github/workflows/figures.yml@main
+    with:
+      python-version: "3.12"

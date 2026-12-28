@@ -1,11 +1,14 @@
+# Bindery defaults
 node_modules/
 _build/
-.generated/
 .myst/
 .env
 .env.*
 .DS_Store
 npm-debug.log*
+# End Bindery defaults
+
+.generated/
 __pycache__/
 *.py[cod]
 
