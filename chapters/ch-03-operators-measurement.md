@@ -4,6 +4,12 @@ title: Operators and Measurement
 
 # Operators and measurement
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-03-summary) · [Exercises](#review-03-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1058,6 +1064,7 @@ distinguish two common laboratory instructions that are easy to conflate in
 words but behave quite differently: "measure and forget the result" versus
 "measure and select one result."
 
+(review-03-summary)=
 ## Summary
 
 - Hermitian operators represent observables; their eigenvalues are possible
@@ -1076,6 +1083,7 @@ words but behave quite differently: "measure and forget the result" versus
 - Density operators describe pure states and mixtures in one framework;
   unread measurements remove coherence in the measured basis.
 
+(review-03-exercises)=
 ## Exercises
 
 Exercises 1–7 build the essential operator, projector, and expectation-value

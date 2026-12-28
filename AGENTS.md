@@ -29,12 +29,19 @@ npm run figures
 ## Intentional differences
 
 - `check:toolchain` and `h5p:prepare` support H5P. `prestart` and `prebuild` run both. There is no `h5p:generate` or `h5p:check`.
-- `verify` runs H5P prepare, `python3 scripts/verify_book.py`, `check:project`, and `npm test`, so `check` can stay `npm run verify && myst build --html --strict --check-links`.
+- `verify` runs H5P prepare, `myst-tools structure`, `check:project`, and `npm test`, so `check` can stay `npm run verify && myst build --html --strict --check-links`.
 - `figures` regenerates chapter figures. `check:figures`, `check:project`, `test:exports`, `build:exports`, `build:pdf`, `build:chapters`, and `build:docx` cover figures, project metadata, and print editions.
 - `check:project` checks that the website table of contents and the print export list the same chapter files, and that every figure has alternative text.
 - `devDependencies` includes `fflate`.
-- `scripts/setup-pwa.mjs` deletes the duplicate `/build/h5p` copy MyST emits and marks H5P iframes `loading="lazy"`.
+- `myst-tools pwa` deletes the duplicate `/build/h5p` copy MyST emits and marks H5P iframes `loading="lazy"`.
 
 ## Presentation gap
 
 Exercises are a plain numbered list under `## Exercises`, and partial answers use a `{dropdown}` titled Exercise N. The export plugin's `{exercise}` / `{solution}` rewrite is unused on purpose. Switching to those directives is deferred.
+
+## Published site checks
+
+Both `build` and `check` run `myst-tools check-site`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.
