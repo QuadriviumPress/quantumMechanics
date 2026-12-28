@@ -4,6 +4,12 @@ title: Modern Quantum Applications
 
 # Modern quantum applications
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-12-summary) · [Exercises](#review-12-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -547,6 +553,7 @@ Terms such as *superposition*, *entanglement*, and *quantum advantage* name
 specific mathematical and experimental resources. They should lead to
 testable probability distributions, not serve as substitutes for a mechanism.
 
+(review-12-summary)=
 ## Summary
 
 - Qubits are physical two-state systems controlled with unitary gates and
@@ -564,6 +571,7 @@ testable probability distributions, not serve as substitutes for a mechanism.
 - Computation, sensing, clocks, resonance, and simulation all use controlled
   preparation, phase evolution, interference, and readout.
 
+(review-12-exercises)=
 ## Exercises
 
 1. Find the action of $\hat H_{\mathrm q}$, $\hat S$, and $\hat X$ on each

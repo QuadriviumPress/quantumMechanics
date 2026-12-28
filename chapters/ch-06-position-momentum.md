@@ -4,6 +4,12 @@ title: Position and Momentum Representations
 
 # Position and momentum representations
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-06-summary) · [Exercises](#review-06-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -877,6 +883,7 @@ frequencies from repeated trials—but only the second involves selecting an
 outcome and preparing a new state for whatever comes next.
 :::
 
+(review-06-summary)=
 ## Summary
 
 - A wavefunction is a state's coordinate function in the position basis.
@@ -894,6 +901,7 @@ outcome and preparing a new state for whatever comes next.
   the mean.
 - Finite-resolution measurements project onto ranges rather than exact points.
 
+(review-06-exercises)=
 ## Exercises
 
 Exercises 1–12 build the core representation, normalization, Fourier, and

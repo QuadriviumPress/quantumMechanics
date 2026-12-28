@@ -4,6 +4,12 @@ title: Time Evolution
 
 # Time evolution
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-04-summary) · [Exercises](#review-04-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -925,6 +931,7 @@ their coherence. If its outcomes were pooled, the second pulse would yield
 equal final $z$ probabilities rather than a full-contrast fringe.
 :::
 
+(review-04-summary)=
 ## Summary
 
 - The Hamiltonian generates deterministic, unitary evolution between
@@ -948,6 +955,7 @@ equal final $z$ probabilities rather than a full-contrast fringe.
 - Ramsey sequences turn accumulated relative phase into measurable
   population fringes.
 
+(review-04-exercises)=
 ## Exercises
 
 Exercises 1–9 establish the core evolution and measurement workflow.
