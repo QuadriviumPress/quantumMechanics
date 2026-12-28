@@ -4,6 +4,12 @@ title: Composite Systems and Entanglement
 
 # Composite systems and entanglement
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-05-summary) · [Exercises](#review-05-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1065,6 +1071,7 @@ Yes. All four Bell states give $\hat\rho_A=\hat I/2$. Local statistics do not
 contain all information in a joint state.
 :::
 
+(review-05-summary)=
 ## Summary
 
 - Composite state spaces are tensor products, and their dimensions multiply.
@@ -1081,6 +1088,7 @@ contain all information in a joint state.
   states such as the Werner state are entangled only above a threshold
   mixing parameter.
 
+(review-05-exercises)=
 ## Exercises
 
 Exercises 1–12 are the foundational set. Exercises 13–18 consolidate the

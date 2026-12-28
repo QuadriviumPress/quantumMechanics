@@ -59,7 +59,7 @@ the committed set, with the exact Matplotlib version pinned in
 
 Chapters embed running browser simulations with the `{openlyceum}`, `{phet}`,
 `{phet-legacy}`, or `{simulation}` directives, supplied by
-[`plugins/simulation.mjs`](plugins/simulation.mjs):
+[`myst-media/simulation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/simulation.mjs):
 
 ````markdown
 ```{openlyceum} SternGerlach
@@ -126,7 +126,7 @@ to `main` build HTML only. Development and release procedures are collected in
 
 This book's chapters currently write exercises as a plain numbered list rather
 than `{exercise}`/`{solution}` directives, so
-[`plugins/export.mjs`](plugins/export.mjs)'s rewriting of those two node types
+[`myst-media/export.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/export.mjs)'s rewriting of those two node types
 is presently a no-op; its `{margin}`, `{dropdown}`, and cross-reference
 handling still applies.
 

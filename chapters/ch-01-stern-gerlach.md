@@ -4,6 +4,12 @@ title: Stern–Gerlach Experiments
 
 # Stern–Gerlach experiments
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-01-summary) · [Exercises](#review-01-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -798,6 +804,7 @@ the final $z$ result 50–50, whereas a device that merely reads a permanent
 $z$ label should not erase it.
 :::
 
+(review-01-summary)=
 ## Summary
 
 - A Stern–Gerlach analyzer correlates a spin component with one of two
@@ -816,6 +823,7 @@ $z$ label should not erase it.
   they force classical and quantum explanations to make different
   predictions.
 
+(review-01-exercises)=
 ## Exercises
 
 Exercises 1–6 rehearse the core analyzer logic, 7–11 consolidate angle rules

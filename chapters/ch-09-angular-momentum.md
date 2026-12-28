@@ -4,6 +4,12 @@ title: Angular Momentum
 
 # Angular momentum
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-09-summary) · [Exercises](#review-09-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -681,6 +687,7 @@ is the same splitting pattern responsible for the sodium D-line doublet, where
 the $3p$ level's $j=\tfrac32$ and $j=\tfrac12$ components acquire slightly
 different energies and hence emit at two closely spaced wavelengths.
 
+(review-09-summary)=
 ## Summary
 
 - Angular momentum is defined by its commutation algebra, not by any single
@@ -701,6 +708,7 @@ different energies and hence emit at two closely spaced wavelengths.
   singlet; orbital and spin angular momentum combine into fine-structure
   multiplets with a predictable splitting pattern.
 
+(review-09-exercises)=
 ## Exercises
 
 1. Use equation {eq}`angular-ladder` to build the matrix of $\hat J_x$ for

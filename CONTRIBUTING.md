@@ -29,7 +29,7 @@ suites without a full build.
 Follow the heading, directive, and exercise conventions already used in
 `chapters/`. The page outline is derived from the numbered `##` headings
 automatically. Every figure needs useful `:alt:` text and every reusable
-target needs a unique label. `scripts/verify_book.py` (run by `npm run
+target needs a unique label. `myst-tools structure` (run by `npm run
 verify`) checks labels, image references, and common conversion artifacts.
 
 Keep source attribution current in `SOURCES.md`. Record the source and license
