@@ -18,7 +18,7 @@ Three things have to be fixed up before pandoc will take that file:
 1. **The preamble.** Pandoc cannot parse the template's ``\\renewenvironment``
    for quotes, and does not need to: it is asked to read a body, so it is given
    a minimal preamble with no-op stubs for the four spacing commands that
-   ``plugins/export.mjs`` emits.
+   ``myst-media/export.mjs`` emits.
 2. **``\\include``.** The book is one master file plus fourteen chapter files.
    They are concatenated here rather than left to pandoc's include handling,
    which resolves paths relative to the working directory.
@@ -42,7 +42,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-# Stand-ins for the spacing commands plugins/export.mjs brackets each exercise
+# Stand-ins for the spacing commands myst-media/export.mjs brackets each exercise
 # and solution with. They carry no content, so pandoc can ignore them entirely --
 # but it must know their names, or it stops at the first one.
 STUB_COMMANDS = (
@@ -80,7 +80,7 @@ def flatten(master: Path) -> str:
 
 
 # myst-to-tex turns a Markdown thematic break into this; pandoc's LaTeX reader
-# cannot parse the nested braces and aborts. plugins/export.mjs rewrites the
+# cannot parse the nested braces and aborts. myst-media/export.mjs rewrites the
 # break before export, but keep the substitution as a backstop for a .tex that
 # was built without that plugin path.
 _CENTERLINE_RULE = re.compile(r"\\centerline\{\\rule\{[^}]+\}\{[^}]+\}\}")
