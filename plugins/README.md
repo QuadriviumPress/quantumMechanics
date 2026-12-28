@@ -3,17 +3,17 @@
 Five plugins address the same problem: the website can do things paper cannot,
 and the book still has to survive PDF, Word, Markdown, and browser printing.
 
-- [`simulation.mjs`](simulation.mjs) — embeds a running browser simulation on
+- [`myst-media/simulation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/simulation.mjs) — embeds a running browser simulation on
   the website and falls back to a screenshot, a caption, and a link everywhere
   else. Provides `{simulation}`, `{openlyceum}`, `{phet}`, `{phet-legacy}`.
-- [`animation.mjs`](animation.mjs) — embeds a local looping canvas page and
+- [`myst-media/animation.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/animation.mjs) — embeds a local looping canvas page and
   falls back to a static figure. Provides `{animation}` (alias `{anim}`).
-- [`video.mjs`](video.mjs) — embeds YouTube or Vimeo through a privacy-conscious
+- [`myst-media/video.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/video.mjs) — embeds YouTube or Vimeo through a privacy-conscious
   player and falls back to a poster plus durable source link. Provides `{video}`.
-- [`h5p.mjs`](h5p.mjs) — embeds the book's self-hosted, auto-graded chapter
+- [`myst-media/h5p.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/h5p.mjs) — embeds the book's self-hosted, auto-graded chapter
   activities and retains the written question as a static fallback. Provides
   `{h5p}`. See [`../h5p/README.md`](../h5p/README.md) for how to add one.
-- [`export.mjs`](export.mjs) — rewrites the node types no export renderer
+- [`myst-media/export.mjs`](https://github.com/QuadriviumPress/bindery/blob/main/packages/myst-media/export.mjs) — rewrites the node types no export renderer
   handles into ones every renderer handles. Inert unless `MYST_PRINT` is set.
 
 All four media plugins are registered in [`../myst.yml`](../myst.yml):
@@ -21,11 +21,11 @@ All four media plugins are registered in [`../myst.yml`](../myst.yml):
 ```yaml
 project:
   plugins:
-    - plugins/animation.mjs
-    - plugins/video.mjs
-    - plugins/h5p.mjs
-    - plugins/simulation.mjs
-    - plugins/export.mjs
+    - node_modules/@quadriviumpress/myst-media/animation.mjs
+    - node_modules/@quadriviumpress/myst-media/video.mjs
+    - node_modules/@quadriviumpress/myst-media/h5p.mjs
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
+    - node_modules/@quadriviumpress/myst-media/export.mjs
   static_files:
     - animations
     - .generated/h5p

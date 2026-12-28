@@ -4,16 +4,20 @@ cd "$(dirname "$0")/.."
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-cp -a scripts images "$work/"
+cp -a scripts images requirements-figures.txt "$work/"
 original="$PWD/images"
 cd "$work"
 export MPLCONFIGDIR="$work/.matplotlib"
 
 python3 - <<'PY'
+from pathlib import Path
 import matplotlib
-if matplotlib.__version__ != "3.11.1":
+
+[required] = [line.split("==")[1] for line in Path("requirements-figures.txt").read_text().splitlines()
+              if line.startswith("matplotlib==")]
+if matplotlib.__version__ != required:
     raise SystemExit(
-        f"Matplotlib 3.11.1 is required for deterministic SVGs; found {matplotlib.__version__}. "
+        f"Matplotlib {required} is required for deterministic SVGs; found {matplotlib.__version__}. "
         "Install requirements-figures.txt first."
     )
 PY

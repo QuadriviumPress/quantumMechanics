@@ -4,7 +4,7 @@
 %% It began as MyST's stock `plain_latex_book` and diverges from it in five ways,
 %% each of which is load-bearing:
 %%
-%%   1. The problem-set commands that plugins/export.mjs brackets every exercise
+%%   1. The problem-set commands that myst-media/export.mjs brackets every exercise
 %%      and solution with. Neither may be boxed -- see the comment there.
 %%   2. Sectioning depth pinned to match the website's numbering exactly.
 %%   3. Page geometry and running heads for something meant to be printed.
@@ -149,7 +149,7 @@
 %% ---------------------------------------------------------------------------
 %% Problem sets
 %%
-%% plugins/export.mjs renders every {exercise} and {solution} as a bold run-in
+%% myst-media/export.mjs renders every {exercise} and {solution} as a bold run-in
 %% title followed by the body, bracketed by the commands below. Two constraints
 %% shaped that:
 %%
@@ -170,7 +170,7 @@
   \begingroup\leftskip=1.2em\relax\noindent}
 \newcommand{\mystsolutionend}{\par\endgroup\medskip}
 
-%% Quotes -- and, by way of plugins/export.mjs, {margin} notes. The web theme
+%% Quotes -- and, by way of myst-media/export.mjs, {margin} notes. The web theme
 %% floats a margin note beside the text; a printed page this wide has no margin
 %% to float into, so it becomes a rule-and-tint aside in the flow. pandoc reads
 %% \begin{quote} natively, so it survives into Word as a block quotation.

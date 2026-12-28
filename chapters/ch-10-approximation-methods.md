@@ -4,6 +4,12 @@ title: Approximation Methods
 
 # Approximation methods
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-10-summary) · [Exercises](#review-10-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -553,6 +559,7 @@ An approximation should report:
 4. the range where the expression is expected to work; and
 5. at least one independent check.
 
+(review-10-summary)=
 ## Summary
 
 - Perturbation theory organizes corrections in powers of a small coupling, but
@@ -571,6 +578,7 @@ An approximation should report:
   one.
 - Every approximation needs an explicit control parameter and validity check.
 
+(review-10-exercises)=
 ## Exercises
 
 1. Derive equations {eq}`first-order-energy` and

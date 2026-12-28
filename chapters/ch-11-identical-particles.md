@@ -4,6 +4,12 @@ title: Identical Particles
 
 # Identical particles
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-11-summary) · [Exercises](#review-11-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -530,6 +536,7 @@ them. Then exchange terms are negligibly small. As wavefunctions overlap,
 particle-by-particle labels cease to support correct predictions and the
 symmetrized description becomes essential.
 
+(review-11-summary)=
 ## Summary
 
 - Identical-particle labels are not observable, so exchange constrains the
@@ -549,6 +556,7 @@ symmetrized description becomes essential.
 - Exclusion alone produces a temperature-independent degeneracy pressure that
   stabilizes white dwarfs and neutron stars against gravitational collapse.
 
+(review-11-exercises)=
 ## Exercises
 
 1. Normalize the symmetric and antisymmetric states when $a$ and $b$ are
