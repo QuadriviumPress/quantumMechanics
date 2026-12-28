@@ -33,7 +33,7 @@ npm run figures
 - `figures` regenerates chapter figures. `check:figures`, `check:project`, `test:exports`, `build:exports`, `build:pdf`, `build:chapters`, and `build:docx` cover figures, project metadata, and print editions.
 - `check:project` checks that the website table of contents and the print export list the same chapter files, and that every figure has alternative text.
 - `devDependencies` includes `fflate`.
-- `scripts/setup-pwa.mjs` deletes the duplicate `/build/h5p` copy MyST emits and marks H5P iframes `loading="lazy"`.
+- `myst-tools pwa` deletes the duplicate `/build/h5p` copy MyST emits and marks H5P iframes `loading="lazy"`.
 
 ## Presentation gap
 
@@ -41,7 +41,7 @@ Exercises are a plain numbered list under `## Exercises`, and partial answers us
 
 ## Published site checks
 
-Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+Both `build` and `check` run `myst-tools check-site`. Keep the published
 page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
-For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
 writes a sibling AVIF. Preserve the original and its attribution.

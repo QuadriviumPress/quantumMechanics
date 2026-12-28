@@ -151,7 +151,7 @@ function runH5p( data, vfile ) {
       align,
       title,
       // Retained in the AST for renderers that support the native attribute;
-      // setup-pwa.mjs also adds it to built HTML for the current MyST theme.
+      // `myst-tools pwa` also adds it to built HTML for the current MyST theme.
       loading: 'lazy',
       class: [ 'h5p-frame', options.class ].filter( Boolean ).join( ' ' )
     },

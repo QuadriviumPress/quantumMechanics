@@ -15,10 +15,10 @@
     "prestart": "npm run check:toolchain && npm run h5p:prepare",
     "start": "myst start",
     "prebuild": "npm run check:toolchain && npm run h5p:prepare",
-    "build": "myst build --html && node scripts/setup-pwa.mjs && node scripts/check-site.mjs",
+    "build": "myst build --html && myst-tools pwa && myst-tools check-site",
     "precheck": "npm run check:toolchain",
-    "verify": "node scripts/verify-myst.mjs && npm run h5p:prepare && python3 scripts/verify_book.py && npm run check:project && npm test",
-    "check": "npm run verify && myst build --html --strict --check-links && node scripts/check-site.mjs",
+    "verify": "myst-tools verify && npm run h5p:prepare && python3 scripts/verify_book.py && npm run check:project && npm test",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools check-site",
     "check:figures": "scripts/check-figures.sh",
     "check:project": "node scripts/validate-project.mjs",
     "test": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
@@ -33,7 +33,7 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.3.0",
+    "@quadriviumpress/myst-tools": "2.4.0",
     "fflate": "0.8.4"
   }
 }
