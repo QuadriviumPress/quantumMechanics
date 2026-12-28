@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   title: Quantum Mechanics
   short_title: Quantum Mechanics
@@ -155,13 +157,7 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Quantum Mechanics
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
   actions:
     - title: GitHub
       url: https://github.com/QuadriviumPress/quantumMechanics
