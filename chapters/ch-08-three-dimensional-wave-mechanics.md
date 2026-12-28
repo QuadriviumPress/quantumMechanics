@@ -4,6 +4,12 @@ title: Three-Dimensional Wave Mechanics
 
 # Three-dimensional wave mechanics
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-08-summary) · [Exercises](#review-08-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -691,6 +697,7 @@ by the parity argument in Section 8.6 for electric-dipole coupling. The
 transition can still occur through a weaker higher-multipole process.
 :::
 
+(review-08-summary)=
 ## Summary
 
 - Three-dimensional wave mechanics uses the Laplacian and the physical volume
@@ -711,6 +718,7 @@ transition can still occur through a weaker higher-multipole process.
 - Electric-dipole selection rules ($\Delta\ell=\pm1$, $\Delta m=0,\pm1$) follow
   from parity and angular-momentum addition, not from energy conservation.
 
+(review-08-exercises)=
 ## Exercises
 
 1. Normalize the rectangular-box state in equation

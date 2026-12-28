@@ -16,7 +16,7 @@
 # additionally needs pandoc and poppler-utils; ImageMagick is an optional local
 # fallback for rasterization. See README.md.
 #
-# Two environment variables steer plugins/export.mjs; neither is set for the
+# Two environment variables steer myst-media/export.mjs; neither is set for the
 # website build, where the plugin is inert:
 #
 #   MYST_PRINT      full | student   which edition, and whether solutions appear

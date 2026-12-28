@@ -4,6 +4,12 @@ title: One-Dimensional Wave Mechanics
 
 # One-dimensional wave mechanics
 
++++ { "tags": ["no-pdf"] }
+
+[Summary](#review-07-summary) · [Exercises](#review-07-exercises)
+
++++
+
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -678,6 +684,7 @@ zero potential energy would require exact $p=0$ and $x=0$, contradicting
 $[\hat x,\hat p]=i\hbar$.
 :::
 
+(review-07-summary)=
 ## Summary
 
 - Stationary wavefunctions solve a Hamiltonian boundary-value problem.
@@ -694,6 +701,7 @@ $[\hat x,\hat p]=i\hbar$.
 - Ladder operators reveal the equally spaced harmonic-oscillator spectrum and
   generate every excited state algebraically from one Gaussian ground state.
 
+(review-07-exercises)=
 ## Exercises
 
 Exercises 1–12 form the core set on wells, probability flow, tunneling, and
