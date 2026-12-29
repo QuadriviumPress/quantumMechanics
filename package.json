@@ -18,7 +18,8 @@
     "build": "myst build --html && myst-tools pwa && myst-tools check-site",
     "precheck": "npm run check:toolchain",
     "verify": "myst-tools verify && npm run h5p:prepare && myst-tools structure && npm run check:project && npm test",
-    "check": "npm run verify && myst build --html --strict --check-links && myst-tools check-site",
+    "deploy": "node scripts/export-metadata.mjs prepare && npm run verify && myst build --html --check-links && myst-tools pwa && myst-tools check-site",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools pwa && myst-tools check-site",
     "check:figures": "scripts/check-figures.sh",
     "check:project": "node scripts/validate-project.mjs",
     "test": "node --test tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
@@ -35,7 +36,7 @@
     "sharp": "0.35.6",
     "yaml": "2.9.1",
     "@quadriviumpress/myst-media": "1.1.0",
-    "@quadriviumpress/myst-tools": "2.6.0",
+    "@quadriviumpress/myst-tools": "2.7.0",
     "fflate": "0.8.4",
     "h5p-standalone": "3.8.2"
   }
