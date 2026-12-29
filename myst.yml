@@ -25,6 +25,7 @@ project:
     - Dirac notation
     - MyST Markdown
   plugins:
+    - node_modules/@quadriviumpress/myst-media/simulation.mjs
     # Locally authored looping canvas figures with static print fallbacks.
     - node_modules/@quadriviumpress/myst-media/animation.mjs
     # Privacy-conscious YouTube/Vimeo embeds with poster fallbacks and links.
@@ -32,7 +33,6 @@ project:
     # Self-hosted chapter-review activities, packaged into a minimal static
     # runtime at build time; see h5p/README.md.
     - node_modules/@quadriviumpress/myst-media/h5p.mjs
-    - node_modules/@quadriviumpress/myst-media/simulation.mjs
     # Rewrites exercises, solutions, margin notes and dropdowns into nodes the
     # LaTeX/DOCX renderers understand. Inert unless MYST_PRINT is set, so the
     # website build is untouched; see myst-media/export.mjs.
