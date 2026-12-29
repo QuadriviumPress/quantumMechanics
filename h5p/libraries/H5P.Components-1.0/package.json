@@ -23,5 +23,11 @@
     "mini-css-extract-plugin": "^2.9.4",
     "webpack": "^5.102.1",
     "webpack-cli": "^6.0.1"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0"
+    }
   }
 }
