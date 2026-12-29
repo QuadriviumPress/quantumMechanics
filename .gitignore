@@ -18,3 +18,6 @@ __pycache__/
 
 # MS Office lock files left behind when a document is open during `git add`.
 ~$*
+
+# Staged from the pinned npm package
+/h5p/player/

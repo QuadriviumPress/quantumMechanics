@@ -10,7 +10,7 @@ the directory shipped verbatim to readers.
 ```
 h5p/
   embed.html       generic loader: reads ?id=<content-id> from its own URL
-  player/           vendored h5p-standalone runtime (the H5P core, as a client-side player)
+  player/           generated h5p-standalone runtime (the H5P core, as a client-side player)
   libraries/        catalog of unpacked H5P content-type libraries
   packages/         optional standard .h5p packages, named <content-id>.h5p
   content/
@@ -141,9 +141,7 @@ written per book rather than copied.
 
 ## Where the vendored code came from
 
-- `player/` is the `dist/` folder of `h5p-standalone@3.8.2`
-  (`npm view h5p-standalone version` to check for a newer one; re-copy
-  `node_modules/h5p-standalone/dist/` over `player/` to update it).
+- `npm run h5p:prepare` stages the locked h5p-standalone distribution. Bindery manages embed.html and overrides.css.
 - The libraries currently in `libraries/` were fetched with the official
   [`h5p-cli`](https://github.com/h5p/h5p-cli) toolkit, which clones each
   content type and its dependencies straight from the `h5p` GitHub
