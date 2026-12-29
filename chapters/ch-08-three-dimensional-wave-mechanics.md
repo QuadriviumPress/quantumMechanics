@@ -677,7 +677,7 @@ vanishes unless $m'=m+q$.
 
 :::{caution} A selection rule is not a conservation law
 $\Delta\ell=\pm1$ says a particular coupling's matrix element vanishes by
-symmetry, not that angular momentum or parity is violated for other couplings.
+symmetry for any other $\Delta\ell$, not that angular momentum or parity is violated for other couplings.
 Magnetic-dipole and higher-multipole transitions have different, weaker
 selection rules and become important precisely when the electric-dipole matrix
 element is forbidden.
