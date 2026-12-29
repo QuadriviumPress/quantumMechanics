@@ -303,9 +303,3 @@
 a {
   text-underline-offset: 0.15em;
 }
-
-/* Keep long calculations readable on narrow screens. */
-.math-display {
-  overflow-x: auto;
-  overflow-y: hidden;
-}
