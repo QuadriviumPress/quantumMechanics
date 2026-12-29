@@ -33,8 +33,8 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-media": "1.3.0",
-    "@quadriviumpress/myst-tools": "2.8.0",
+    "@quadriviumpress/myst-media": "1.4.0",
+    "@quadriviumpress/myst-tools": "2.9.0",
     "fflate": "0.8.4",
     "h5p-standalone": "3.8.2"
   }
