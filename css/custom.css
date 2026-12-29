@@ -167,45 +167,18 @@
 }
 /* End QuadriviumPress reading styles. */
 
-:root {
-  --book-accent: #5b4bb7;
-}
-
-a {
-  text-underline-offset: 0.15em;
-}
-
-/* Keep long calculations readable on narrow screens. */
-.math-display {
-  overflow-x: auto;
-  overflow-y: hidden;
-}
-
-/*
- * Styles for interactive-media directives: {simulation}, {openlyceum}, and
- * {phet} from myst-media/simulation.mjs, {animation} from myst-media/animation.mjs,
- * {video} from myst-media/video.mjs, and {h5p} from myst-media/h5p.mjs. Merged here
- * rather than kept as a separate stylesheet because `site.options.style`
- * accepts only one file.
- *
- * Each directive emits an iframe *and* a screenshot (or, for h5p, an ungraded
- * static version) as siblings of one figure, because no single node type
- * survives every MyST output format. On the website both would be visible,
- * so this hides the screenshot and flips the pair back around for print.
- */
+/* Bindery media styles */
 
 /* The static fallback exists for PDF, DOCX, Markdown, and print. */
-.simulation-placeholder,
-.animation-placeholder,
-.video-placeholder {
+.simulation-placeholder {
   display: none;
 }
 
 /*
  * The MyST theme wraps every iframe in a div carrying an inline
  * `padding-bottom: 60%`, which is the aspect ratio. 60% matches the
- * SceneryStack 1024x618 frame almost exactly, so only other ratios need a
- * rule here -- and each one has to win against an inline style.
+ * SceneryStack 1024x618 frame almost exactly, so only other ratios need a rule
+ * here -- and each one has to win against an inline style.
  */
 .simulation-aspect-768x504 > div {  /* PhET */
   padding-bottom: 65.63% !important;
@@ -223,6 +196,27 @@ a {
   padding-bottom: 100% !important;
 }
 
+/* The caption line that links to the live simulation. */
+.simulation-link {
+  font-size: 0.9em;
+}
+
+@media print {
+  .simulation-frame { display: none; }
+  .simulation-placeholder {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+/* The static fallback exists for PDF, DOCX, Markdown, and print. */
+.animation-placeholder {
+  display: none;
+}
+
+/* The default {animation} aspect ratio: a single wide plot panel. */
 .animation-aspect-2x1 > div {
   padding-bottom: 50% !important;
 }
@@ -231,17 +225,33 @@ a {
   padding-bottom: 100% !important;
 }
 
-.animation-aspect-4x3 > div,
-.video-aspect-4x3 > div {
+.animation-aspect-4x3 > div {
   padding-bottom: 75% !important;
+}
+
+@media print {
+  .animation-frame { display: none; }
+  .animation-placeholder {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+/* The poster exists for PDF, DOCX, Markdown, and print. */
+.video-placeholder {
+  display: none;
 }
 
 .video-aspect-16x9 > div {
   padding-bottom: 56.25% !important;
 }
 
-/* The caption line that links to the live simulation or video. */
-.simulation-link,
+.video-aspect-4x3 > div {
+  padding-bottom: 75% !important;
+}
+
 .video-link {
   font-size: 0.9em;
 }
@@ -250,7 +260,21 @@ a {
   font-weight: 600;
 }
 
-/* H5P question sets use a fixed viewport rather than a video aspect ratio. */
+@media print {
+  .video-frame { display: none; }
+  .video-placeholder {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+/*
+ * H5P activities do not share one useful aspect ratio. Use a generous default
+ * viewport rather than the theme's video-style percentage-padding trick; a
+ * content type that needs more room can opt into a taller custom class.
+ */
 .h5p-frame > div {
   height: 30rem;
   padding-bottom: 0 !important;
@@ -260,33 +284,28 @@ a {
   height: 30rem;
 }
 
+/* The static fallback exists for PDF, DOCX, Markdown, and print. */
 .h5p-fallback {
   display: none;
 }
 
-/*
- * Printing from the browser is a fourth static path, alongside PDF, DOCX,
- * and Markdown. An iframe prints as a blank rectangle at best, so swap in
- * the screenshot the exports already use.
- */
 @media print {
-  .simulation-frame,
-  .animation-frame,
-  .video-frame,
-  .h5p-frame {
-    display: none;
-  }
+  .h5p-frame { display: none; }
+  .h5p-fallback { display: block; }
+}
 
-  .simulation-placeholder,
-  .animation-placeholder,
-  .video-placeholder {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto;
-  }
+/* End Bindery media styles */
 
-  .h5p-fallback {
-    display: block;
-  }
+:root {
+  --book-accent: #5b4bb7;
+}
+
+a {
+  text-underline-offset: 0.15em;
+}
+
+/* Keep long calculations readable on narrow screens. */
+.math-display {
+  overflow-x: auto;
+  overflow-y: hidden;
 }
