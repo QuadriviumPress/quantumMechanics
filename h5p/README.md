@@ -10,7 +10,7 @@ the directory shipped verbatim to readers.
 ```
 h5p/
   embed.html       generic loader: reads ?id=<content-id> from its own URL
-  libraries/        catalog of unpacked H5P content-type libraries
+  libraries/        optional unpacked H5P libraries
   packages/         optional standard .h5p packages, named <content-id>.h5p
   content/
     <id>/
@@ -28,9 +28,9 @@ documentation, tests, package-manager files, and other development material are
 left behind. `myst.yml` publishes that generated tree at `/h5p/...` regardless
 of where a chapter page that embeds it lives.
 
-No activities are authored yet — `content/` and `packages/` do not exist until
-the first one is added. `npm run h5p:prepare` requires at least one activity to
-produce a non-empty tree; run it after adding your first activity, not before.
+This edition has no authored activities yet. Preparation stages the player.
+Include dependencies with the first standard `.h5p` package or provide the
+needed libraries under `h5p/libraries/`. The previous [catalog](https://github.com/QuadriviumPress/quantumMechanics/tree/2be0eed436f436f9889fab8fedf7fde2c6a853ff/h5p/libraries) is available in Git history.
 
 ## Why this layout
 
@@ -141,28 +141,3 @@ written per book rather than copied.
 ## Where the vendored code came from
 
 - `npm run h5p:prepare` stages the locked h5p-standalone distribution. Bindery manages embed.html and overrides.css.
-- The libraries currently in `libraries/` were fetched with the official
-  [`h5p-cli`](https://github.com/h5p/h5p-cli) toolkit, which clones each
-  content type and its dependencies straight from the `h5p` GitHub
-  organization (`h5p core && h5p setup h5p-multi-choice`). Standard `.h5p`
-  packages can contribute additional libraries, so experimenting with another
-  content type does not require changing the player or the MyST plugin.
-
-| Library | Version |
-|---|---|
-| H5P.MultiChoice | 1.16 |
-| H5P.QuestionSet | 1.21 |
-| H5P.TrueFalse | 1.8 |
-| H5P.DragText | 1.10 |
-| H5P.Blanks | 1.14 |
-| H5P.MarkTheWords | 1.11 |
-| H5P.Image | 1.1 |
-| H5P.Video | 1.6 |
-| H5P.TextUtilities | 1.3 |
-| H5P.Question | 1.5 |
-| H5P.JoubelUI | 1.3 |
-| H5P.Components | 1.0 |
-| H5P.Transition | 1.0 |
-| H5P.FontIcons | 1.0 |
-| FontAwesome | 4.5 |
-| jQuery.ui | 1.10 |
