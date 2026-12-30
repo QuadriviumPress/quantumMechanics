@@ -18,6 +18,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Arc, Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 import numpy as np
 
+from figures.figure_output import save_svg
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "images" / "figures"
@@ -63,16 +65,10 @@ def new_figure(width: float = 10.5, height: float = 4.8):
 
 
 def finish(fig, filename: str):
-    OUT.mkdir(parents=True, exist_ok=True)
-    path = OUT / filename
-    fig.savefig(
-        path,
-        format="svg",
-        bbox_inches="tight",
-        pad_inches=0.08,
+    path = save_svg(
+        fig, OUT / filename, pad=0.08,
         metadata={"Date": None, "Creator": "QuadriviumPress figure generator"},
     )
-    plt.close(fig)
     print(path.relative_to(ROOT))
 
 
