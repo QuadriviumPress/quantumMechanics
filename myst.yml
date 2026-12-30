@@ -170,3 +170,10 @@ site:
     # Chapters number ## reading sections (N.1, N.2, …); depth 2 keeps the
     # right-hand outline to those assignable units (plus Summary / Exercises).
     outline_maxdepth: 2
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/quantumMechanics/issues/new?labels=correction

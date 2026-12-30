@@ -12,5 +12,6 @@
     "h5p/embed.html"
   ],
   "maxWebBytes": 7000000,
-  "maxExportBytes": 100000000
+  "maxExportBytes": 100000000,
+  "themeColor": "#8d5a00"
 }
