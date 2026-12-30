@@ -126,6 +126,10 @@ project:
           level: 0
   # Website sidebar: a flat reading order within each part. The right-hand page
   # outline supplies each chapter's numbered sections.
+  abbreviations:
+    CNOT: controlled-NOT gate
+    WKB: Wentzel–Kramers–Brillouin
+    CHSH: Clauser–Horne–Shimony–Holt
   toc:
     - file: index.md
     - title: Quantum states and dynamics
