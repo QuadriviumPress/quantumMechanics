@@ -74,7 +74,7 @@ offprints; chapter, image, and test changes trigger this workflow.
 A complete `scripts/build-exports.sh all` run writes `exports/metadata.json`
 with the source commit, UTC build date, and hashes of the downloadable files.
 Keep this manifest with the export artifacts and release assets. Deployment
-runs `node scripts/export-metadata.mjs prepare` to show verified dates and
+runs `npx myst-tools export-metadata prepare quantum-mechanics` to show verified dates and
 revisions on the landing page and in the download menu. This updates the CI
 checkout's `index.md` and `myst.yml`; do not commit these generated labels.
 Older exports, or files whose hashes do not match, are explicitly labeled as

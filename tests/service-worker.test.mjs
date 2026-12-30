@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import test from 'node:test';
 
-const source = fs.readFileSync(new URL('../pwa/service-worker.js', import.meta.url), 'utf8');
+const source = fs.readFileSync(new URL('../node_modules/@quadriviumpress/myst-tools/pwa/service-worker.js', import.meta.url), 'utf8');
 const scope = 'https://example.test/quantumMechanics/';
 const prefix = `quantum-mechanics:${encodeURIComponent(scope)}:`;
 

@@ -36,7 +36,7 @@ npm run figures
 ## Intentional differences
 
 - `check:toolchain` and `h5p:prepare` support H5P. `prestart` and `prebuild` run both. There is no `h5p:generate` or `h5p:check`.
-- `verify` runs `myst-tools structure`, H5P prepare, and `npm test`, so `check` can stay `npm run verify && myst build --html --strict --check-links`.
+- `verify` runs `myst-tools structure`, H5P prepare, and `npm test`, so `check` can stay `npm run verify && myst-tools site --strict --check-links`.
 - `figures` regenerates chapter figures. `check:figures`, `test:exports`, `build:exports`, `build:pdf`, `build:chapters`, and `build:docx` cover figures and print editions.
 - `myst-tools structure` checks that the website table of contents and the print export list the same chapters, and that every figure has alternative text.
 - `devDependencies` includes `fflate`.

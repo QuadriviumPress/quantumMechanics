@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { parse } from 'yaml';
-import { slug } from '../scripts/export-metadata.mjs';
+const slug = 'quantum-mechanics';
 import { prepareDownloads } from '@quadriviumpress/myst-tools/export-metadata';
 
 test('downloads show verified provenance and never date a mismatched or legacy file', () => {
