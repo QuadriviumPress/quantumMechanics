@@ -10,6 +10,12 @@ title: Identical Particles
 
 +++
 
+```{admonition} Why can two identical fermions never occupy exactly the same one-particle state?
+:class: dropdown qp-review qp-chapter
+
+Exchanging them must reverse the sign of the joint state. Identical factors would leave it unchanged, forcing the antisymmetrized state to vanish.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

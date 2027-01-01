@@ -10,6 +10,12 @@ title: Angular Momentum
 
 +++
 
+```{admonition} Can a state with definite nonzero orbital angular momentum magnitude have zero z component?
+:class: dropdown qp-review qp-chapter
+
+Yes. Every positive integer orbital angular momentum quantum number allows magnetic quantum number zero.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

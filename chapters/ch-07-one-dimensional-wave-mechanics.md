@@ -10,6 +10,12 @@ title: One-Dimensional Wave Mechanics
 
 +++
 
+```{admonition} Can a bound state extend into a region where the potential exceeds its energy?
+:class: dropdown qp-review qp-chapter
+
+Yes. In a finite barrier the wavefunction can decay over distance without vanishing at the boundary.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

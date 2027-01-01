@@ -10,6 +10,12 @@ title: Operators and Measurement
 
 +++
 
+```{admonition} Can the expectation value lie between two possible measurement outcomes?
+:class: dropdown qp-review qp-chapter
+
+Yes. It is a probability-weighted mean and need not itself be an eigenvalue.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

@@ -10,6 +10,12 @@ title: Approximation Methods
 
 +++
 
+```{admonition} What sets the first-order energy shift for a nondegenerate level?
+:class: dropdown qp-review qp-chapter
+
+It is the expectation value of the perturbation in the unperturbed state.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

@@ -28,6 +28,34 @@ Begin with [Stern–Gerlach experiments](chapters/ch-01-stern-gerlach.md).
 Predict the outcome of each concept check before reading the explanation.
 After the summary, try the exercises before consulting any selected guidance.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} A spin-up beam enters a second analyzer with the same axis. Which output receives the particles?
+:class: dropdown qp-review
+
+In an ideal experiment without intervening spin evolution, all emerge from the spin-up output. The first selection prepared an eigenstate of the second measurement.
+
+[Review stern–gerlach measurements](chapters/ch-01-stern-gerlach.md)
+```
+
+```{admonition} What probability corresponds to an amplitude of negative one half?
+:class: dropdown qp-review
+
+One quarter. Take the squared magnitude of the amplitude. The sign can still matter when amplitudes interfere.
+
+[Review probability amplitudes](chapters/ch-02-states-amplitudes.md)
+```
+
+```{admonition} Does an energy eigenstate of a time-independent Hamiltonian change its position probability density over time?
+:class: dropdown qp-review
+
+No. Time evolution multiplies the state by a phase of unit magnitude. Taking the squared magnitude removes that phase.
+
+[Review time evolution](chapters/ch-04-time-evolution.md)
+```
+
 ## Who this book is for
 
 The intended reader has completed introductory mechanics and electromagnetism,

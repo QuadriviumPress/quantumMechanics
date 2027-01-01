@@ -10,6 +10,12 @@ title: States and Probability Amplitudes
 
 +++
 
+```{admonition} Does multiplying an entire state vector by a phase change measurement probabilities?
+:class: dropdown qp-review qp-chapter
+
+No. The same phase multiplies every amplitude and cancels in each squared magnitude.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

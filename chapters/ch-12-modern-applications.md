@@ -10,6 +10,12 @@ title: Modern Quantum Applications
 
 +++
 
+```{admonition} Why can a qubit lose interference even without an energy transition?
+:class: dropdown qp-review qp-chapter
+
+Interactions with the environment can scramble relative phase information while leaving the populations unchanged.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

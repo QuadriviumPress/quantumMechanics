@@ -10,6 +10,12 @@ title: Stern–Gerlach Experiments
 
 +++
 
+```{admonition} Why can a second spin analyzer change the outcome of a later measurement along the original axis?
+:class: dropdown qp-review qp-chapter
+
+An intervening measurement along a different axis can prepare a new state that lacks a definite original spin component.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

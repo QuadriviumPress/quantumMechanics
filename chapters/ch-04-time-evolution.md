@@ -10,6 +10,12 @@ title: Time Evolution
 
 +++
 
+```{admonition} What happens to the norm of a state under unitary evolution?
+:class: dropdown qp-review qp-chapter
+
+It stays constant, preserving the total probability.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

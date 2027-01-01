@@ -10,6 +10,12 @@ title: Three-Dimensional Wave Mechanics
 
 +++
 
+```{admonition} Why use spherical coordinates for a central potential?
+:class: dropdown qp-review qp-chapter
+
+The potential depends only on radius, allowing the angular dependence to be treated separately.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

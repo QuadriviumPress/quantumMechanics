@@ -10,6 +10,12 @@ title: Composite Systems and Entanglement
 
 +++
 
+```{admonition} How many basis states describe two distinguishable spin-half particles together?
+:class: dropdown qp-review qp-chapter
+
+Each has two basis states. Taking all pairs gives four joint basis states.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:

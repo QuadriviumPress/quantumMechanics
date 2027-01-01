@@ -10,6 +10,12 @@ title: Position and Momentum Representations
 
 +++
 
+```{admonition} What happens to the minimum possible momentum spread when position spread halves?
+:class: dropdown qp-review qp-chapter
+
+The uncertainty bound on momentum spread doubles. The actual spread can exceed that bound.
+```
+
 ## Learning objectives
 
 After this chapter, you should be able to:
