@@ -6,7 +6,7 @@ title: Stern–Gerlach Experiments
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-01-learning) · [Summary](#review-01-summary) · [Exercises](#review-01-exercises) · [Before you move on](#check-01)
+[Learning objectives](#study-check-01-learning) · [Summary](#review-01-summary) · [Exercises](#review-01-exercises) · [Repeating a spin measurement](#worked-01) · [Before you move on](#check-01)
 
 +++
 
@@ -916,6 +916,27 @@ above the mean, so it is not especially surprising.
 \alpha=2\cos^{-1}\sqrt{0.64}=2\cos^{-1}(0.8)\approx73.7^\circ.
 ```
 :::
+
+(worked-01)=
+## Repeating a spin measurement
+
+**Quick reference** — An immediate repeat of an ideal projective measurement preserves the selected result when the state has no time to evolve.
+
+```{admonition} Worked example
+**Problem** — An ideal analyzer passes only the up output along the $z$ axis. What fraction of the transmitted beam passes an identical second filter?
+
+**Strategy** — Use the state prepared by the first filter.
+
+**Solution** — Every transmitted particle is already up along $z$, so the second filter passes all of them.
+
+**Check** — The probability of the opposite result is zero, giving a total probability of one.
+```
+
+```{warning} Common mistake
+The fraction refers to the selected beam. The original source may have lost particles at the first filter.
+```
+
+**Explore further** — See [spin preparation with a Stern–Gerlach apparatus](https://quadriviumpress.com/quantumComputingForTheQuantumCurious/ch-04-creating-superposition-stern-gerlach/) in *Quantum Computing for the Quantum Curious*.
 
 (check-01)=
 ## Before you move on

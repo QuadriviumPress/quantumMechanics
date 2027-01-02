@@ -6,7 +6,7 @@ title: Time Evolution
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-04-learning) · [Summary](#review-04-summary) · [Exercises](#review-04-exercises) · [Before you move on](#check-04)
+[Learning objectives](#study-check-04-learning) · [Summary](#review-04-summary) · [Exercises](#review-04-exercises) · [A relative phase clock](#worked-04) · [Before you move on](#check-04)
 
 +++
 
@@ -1048,6 +1048,27 @@ $t=\pi/|\omega|$.
 At $\delta T=0,\pi,2\pi$, the $z+$ probabilities are respectively $1,0,1$;
 the $z-$ probabilities are the complements.
 :::
+
+(worked-04)=
+## A relative phase clock
+
+**Quick reference** — For two stationary states of a time-independent Hamiltonian, the relative phase advances in magnitude at $\Delta E/\hbar$ for a positive energy gap.
+
+```{admonition} Worked example
+**Problem** — Two populated levels differ by 2.0 eV. How long until the relative phase first repeats?
+
+**Strategy** — Set the phase change to $2\pi$, so $T=h/\Delta E$.
+
+**Solution** — Using $h\approx4.14\times10^{-15}$ eV s gives $T\approx2.07\times10^{-15}$ s.
+
+**Check** — Doubling the energy gap halves this time.
+```
+
+```{warning} Common mistake
+The overall phase may still change. The repeating quantity here is the phase difference.
+```
+
+**Explore further** — See [energy differences in hydrogen](https://quadriviumpress.com/modernPhysics/ch-10-the-hydrogen-atom/) in *Modern Physics*.
 
 (check-04)=
 ## Before you move on

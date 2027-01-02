@@ -6,7 +6,7 @@ title: States and Probability Amplitudes
 
 +++ { "tags": ["no-pdf"] }
 
-[Learning objectives](#study-check-02-learning) · [Summary](#review-02-summary) · [Exercises](#review-02-exercises) · [Before you move on](#check-02)
+[Learning objectives](#study-check-02-learning) · [Summary](#review-02-summary) · [Exercises](#review-02-exercises) · [Keeping a relative sign](#worked-02) · [Before you move on](#check-02)
 
 +++
 
@@ -1179,6 +1179,27 @@ $(0,\sqrt3/2,-1/2)$: it lies $120^\circ$ from $+z$ toward $+y$.
 For $\delta=\pi/2$, $(P(z+),P(z-))=(1/2,1/2)$. For $2\pi/3$ the pair is
 $(1/4,3/4)$, and for $\pi$ it is $(0,1)$.
 :::
+
+(worked-02)=
+## Keeping a relative sign
+
+**Quick reference** — The amplitude for the equal positive superposition in a two-state basis is $(a+b)/\sqrt{2}$.
+
+```{admonition} Worked example
+**Problem** — A state has amplitudes $a=1/\sqrt{2}$ and $b=-1/\sqrt{2}$. What is the probability of detecting the equal positive superposition?
+
+**Strategy** — Add the signed amplitudes before squaring.
+
+**Solution** — The numerator vanishes, giving probability zero.
+
+**Check** — The orthogonal difference state has amplitude $(a-b)/\sqrt{2}=1$ and accounts for every trial.
+```
+
+```{warning} Common mistake
+Adding the two individual basis probabilities would erase the relative phase that distinguishes these states.
+```
+
+**Explore further** — See [interference in quantum gates](https://quadriviumpress.com/quantumComputingForTheQuantumCurious/ch-06-quantum-gates/) in *Quantum Computing for the Quantum Curious*.
 
 (check-02)=
 ## Before you move on

@@ -28,6 +28,8 @@ Begin with [Stern–Gerlach experiments](chapters/ch-01-stern-gerlach.md).
 Predict the outcome of each concept check before reading the explanation.
 After the summary, try the exercises before consulting any selected guidance.
 
+**Worked examples** · [Repeating a spin measurement](chapters/ch-01-stern-gerlach.md#worked-01) · [Keeping a relative sign](chapters/ch-02-states-amplitudes.md#worked-02) · [A relative phase clock](chapters/ch-04-time-evolution.md#worked-04)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.
