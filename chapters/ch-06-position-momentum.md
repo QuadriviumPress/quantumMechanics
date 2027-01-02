@@ -6,7 +6,7 @@ title: Position and Momentum Representations
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-06-summary) · [Exercises](#review-06-exercises)
+[Learning objectives](#study-check-06-learning) · [Summary](#review-06-summary) · [Exercises](#review-06-exercises) · [Before you move on](#check-06)
 
 +++
 
@@ -16,6 +16,7 @@ title: Position and Momentum Representations
 The uncertainty bound on momentum spread doubles. The actual spread can exceed that bound.
 ```
 
+(study-check-06-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1008,3 +1009,10 @@ select from them rather than assign the entire bank at once.
     momentum integral directly.
 34. Prove that $\hat T(a)$ is unitary directly from its exponential definition
     and the Hermiticity of $\hat p$.
+
+(check-06)=
+## Before you move on
+
+What happens to the momentum spread as a wave packet becomes more localized?
+
+Next · [One-dimensional wave mechanics](ch-07-one-dimensional-wave-mechanics.md)

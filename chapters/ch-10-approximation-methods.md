@@ -6,7 +6,7 @@ title: Approximation Methods
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-10-summary) · [Exercises](#review-10-exercises)
+[Learning objectives](#study-check-10-learning) · [Summary](#review-10-summary) · [Exercises](#review-10-exercises) · [Before you move on](#check-10)
 
 +++
 
@@ -16,6 +16,7 @@ title: Approximation Methods
 It is the expectation value of the perturbation in the unperturbed state.
 ```
 
+(study-check-10-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -661,3 +662,10 @@ An approximation should report:
     describing the physical situation where it is the natural first method to
     try, and a second sentence describing a warning sign—in the setup or in
     the answer—that the method has been pushed past its domain of validity.
+
+(check-10)=
+## Before you move on
+
+What comparison would tell you whether a perturbation is small?
+
+Next · [Identical particles](ch-11-identical-particles.md)

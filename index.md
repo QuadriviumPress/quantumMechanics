@@ -37,7 +37,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 In an ideal experiment without intervening spin evolution, all emerge from the spin-up output. The first selection prepared an eigenstate of the second measurement.
 
-[Review stern–gerlach measurements](chapters/ch-01-stern-gerlach.md)
+[Review repeatability of spin measurements](chapters/ch-01-stern-gerlach.md#quick-review-1)
 ```
 
 ```{admonition} What probability corresponds to an amplitude of negative one half?
@@ -45,7 +45,7 @@ In an ideal experiment without intervening spin evolution, all emerge from the s
 
 One quarter. Take the squared magnitude of the amplitude. The sign can still matter when amplitudes interfere.
 
-[Review probability amplitudes](chapters/ch-02-states-amplitudes.md)
+[Review the Born rule](chapters/ch-02-states-amplitudes.md#quick-review-2)
 ```
 
 ```{admonition} Does an energy eigenstate of a time-independent Hamiltonian change its position probability density over time?
@@ -53,7 +53,7 @@ One quarter. Take the squared magnitude of the amplitude. The sign can still mat
 
 No. Time evolution multiplies the state by a phase of unit magnitude. Taking the squared magnitude removes that phase.
 
-[Review time evolution](chapters/ch-04-time-evolution.md)
+[Review time evolution of energy eigenstates](chapters/ch-04-time-evolution.md#quick-review-3)
 ```
 
 ## Who this book is for

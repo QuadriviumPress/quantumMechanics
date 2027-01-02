@@ -6,7 +6,7 @@ title: Modern Quantum Applications
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-12-summary) · [Exercises](#review-12-exercises)
+[Learning objectives](#study-check-12-learning) · [Summary](#review-12-summary) · [Exercises](#review-12-exercises) · [Before you move on](#check-12)
 
 +++
 
@@ -16,6 +16,7 @@ title: Modern Quantum Applications
 Interactions with the environment can scramble relative phase information while leaving the populations unchanged.
 ```
 
+(study-check-12-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -653,3 +654,8 @@ testable probability distributions, not serve as substitutes for a mechanism.
     (preparation, transformation, measurement, evidence), what distinguishes
     a genuine demonstration of quantum error correction from one that merely
     shows a syndrome-measurement circuit runs without crashing.
+
+(check-12)=
+## Before you move on
+
+Choose one application and identify the observable that connects its quantum model to a measurement.

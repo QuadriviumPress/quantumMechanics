@@ -6,7 +6,7 @@ title: One-Dimensional Wave Mechanics
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-07-summary) · [Exercises](#review-07-exercises)
+[Learning objectives](#study-check-07-learning) · [Summary](#review-07-summary) · [Exercises](#review-07-exercises) · [Before you move on](#check-07)
 
 +++
 
@@ -16,6 +16,7 @@ title: One-Dimensional Wave Mechanics
 Yes. In a finite barrier the wavefunction can decay over distance without vanishing at the boundary.
 ```
 
+(study-check-07-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -800,3 +801,10 @@ from $-2\kappa a$ to $-4\kappa a$, apart from the algebraic prefactor.
 $N=\lceil14/\pi\rceil=5$. The parity alternates from the even ground state,
 so there are three even states and two odd states.
 :::
+
+(check-07)=
+## Before you move on
+
+Which boundary conditions select the allowed energies in a finite well?
+
+Next · [Three-dimensional wave mechanics](ch-08-three-dimensional-wave-mechanics.md)

@@ -6,7 +6,7 @@ title: Composite Systems and Entanglement
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-05-summary) · [Exercises](#review-05-exercises)
+[Learning objectives](#study-check-05-learning) · [Summary](#review-05-summary) · [Exercises](#review-05-exercises) · [Before you move on](#check-05)
 
 +++
 
@@ -16,6 +16,7 @@ title: Composite Systems and Entanglement
 Each has two basis states. Taking all pairs gives four joint basis states.
 ```
 
+(study-check-05-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1239,3 +1240,10 @@ $S=-2\sqrt2$, so $|S|=2\sqrt2$.
 For $p=1/2$, the final partial-transpose eigenvalue is
 $(1-3p)/4=-1/8$. Its negativity certifies that the state is entangled.
 :::
+
+(check-05)=
+## Before you move on
+
+How would you test whether a two-particle pure state factors into separate states?
+
+Next · [Position and momentum representations](ch-06-position-momentum.md)

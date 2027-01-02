@@ -6,7 +6,7 @@ title: Angular Momentum
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-09-summary) · [Exercises](#review-09-exercises)
+[Learning objectives](#study-check-09-learning) · [Summary](#review-09-summary) · [Exercises](#review-09-exercises) · [Before you move on](#check-09)
 
 +++
 
@@ -16,6 +16,7 @@ title: Angular Momentum
 Yes. Every positive integer orbital angular momentum quantum number allows magnetic quantum number zero.
 ```
 
+(study-check-09-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -769,3 +770,10 @@ different energies and hence emit at two closely spaced wavelengths.
     momentum $L$.
 24. A beam of atoms with $j=2$ has all five $m$ outcomes equally likely.
     Find $\langle J_z\rangle$ and $\langle J_z^2\rangle$.
+
+(check-09)=
+## Before you move on
+
+Which angular momentum components can you specify simultaneously?
+
+Next · [Approximation methods](ch-10-approximation-methods.md)

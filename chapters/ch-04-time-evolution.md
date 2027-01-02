@@ -6,7 +6,7 @@ title: Time Evolution
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-04-summary) · [Exercises](#review-04-exercises)
+[Learning objectives](#study-check-04-learning) · [Summary](#review-04-summary) · [Exercises](#review-04-exercises) · [Before you move on](#check-04)
 
 +++
 
@@ -16,6 +16,7 @@ title: Time Evolution
 It stays constant, preserving the total probability.
 ```
 
+(study-check-04-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -173,6 +174,7 @@ its own simple phase, and transform back to the original basis. This is a
 completely general method for solving the Schrödinger equation, not a trick
 that happens to work only for spin.
 
+(quick-review-3)=
 ## 4.2 Energy eigenstates and phases
 
 Let $|E_n\rangle$ satisfy the time-independent eigenvalue equation
@@ -1046,3 +1048,10 @@ $t=\pi/|\omega|$.
 At $\delta T=0,\pi,2\pi$, the $z+$ probabilities are respectively $1,0,1$;
 the $z-$ probabilities are the complements.
 :::
+
+(check-04)=
+## Before you move on
+
+Why can relative phases change observable probabilities even when the energy probabilities stay fixed?
+
+Next · [Composite systems and entanglement](ch-05-composite-entanglement.md)

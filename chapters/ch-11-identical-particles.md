@@ -6,7 +6,7 @@ title: Identical Particles
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-11-summary) · [Exercises](#review-11-exercises)
+[Learning objectives](#study-check-11-learning) · [Summary](#review-11-summary) · [Exercises](#review-11-exercises) · [Before you move on](#check-11)
 
 +++
 
@@ -16,6 +16,7 @@ title: Identical Particles
 Exchanging them must reverse the sign of the joint state. Identical factors would leave it unchanged, forcing the antisymmetrized state to vanish.
 ```
 
+(study-check-11-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -629,3 +630,10 @@ symmetrized description becomes essential.
     row and each column of the determinant represents, and why it is
     specifically the column structure, and not the row structure, that
     encodes the Pauli principle.
+
+(check-11)=
+## Before you move on
+
+How does exchanging two identical fermions change the state and its probability density?
+
+Next · [Modern quantum applications](ch-12-modern-applications.md)

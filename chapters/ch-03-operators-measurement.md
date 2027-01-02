@@ -6,7 +6,7 @@ title: Operators and Measurement
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-03-summary) · [Exercises](#review-03-exercises)
+[Learning objectives](#study-check-03-learning) · [Summary](#review-03-summary) · [Exercises](#review-03-exercises) · [Before you move on](#check-03)
 
 +++
 
@@ -16,6 +16,7 @@ title: Operators and Measurement
 Yes. It is a probability-weighted mean and need not itself be an eigenvalue.
 ```
 
+(study-check-03-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -1188,3 +1189,10 @@ counts are consistent with a nearly pure state.
 
 and its Bloch vector is $(0,0,1/2)$.
 :::
+
+(check-03)=
+## Before you move on
+
+Which possible results and probabilities follow from measuring an observable in one of its eigenstates?
+
+Next · [Time evolution](ch-04-time-evolution.md)

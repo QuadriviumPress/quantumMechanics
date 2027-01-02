@@ -6,7 +6,7 @@ title: Three-Dimensional Wave Mechanics
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-08-summary) · [Exercises](#review-08-exercises)
+[Learning objectives](#study-check-08-learning) · [Summary](#review-08-summary) · [Exercises](#review-08-exercises) · [Before you move on](#check-08)
 
 +++
 
@@ -16,6 +16,7 @@ title: Three-Dimensional Wave Mechanics
 The potential depends only on radius, allowing the angular dependence to be treated separately.
 ```
 
+(study-check-08-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -786,3 +787,10 @@ transition can still occur through a weaker higher-multipole process.
     $\Delta\ell=\pm1$ and $\Delta m=0,\pm1$ rules.
 24. Explain in your own words why the phrase "hydrogen's degeneracy is
     accidental" is misleading, using the vocabulary introduced in Section 8.5.
+
+(check-08)=
+## Before you move on
+
+How does separation of variables simplify a three-dimensional wave equation?
+
+Next · [Angular momentum](ch-09-angular-momentum.md)

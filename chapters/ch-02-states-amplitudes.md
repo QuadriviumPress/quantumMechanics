@@ -6,7 +6,7 @@ title: States and Probability Amplitudes
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-02-summary) · [Exercises](#review-02-exercises)
+[Learning objectives](#study-check-02-learning) · [Summary](#review-02-summary) · [Exercises](#review-02-exercises) · [Before you move on](#check-02)
 
 +++
 
@@ -16,6 +16,7 @@ title: States and Probability Amplitudes
 No. The same phase multiplies every amplitude and cancels in each squared magnitude.
 ```
 
+(study-check-02-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -333,6 +334,7 @@ alternatives are distinguishable or incoherent. Whether a cross term belongs
 in the calculation is decided by the apparatus, not by algebraic convenience.
 :::
 
+(quick-review-2)=
 ## 2.3 The Born rule
 
 We now have the machinery to turn a state into an actual prediction. The
@@ -1177,3 +1179,10 @@ $(0,\sqrt3/2,-1/2)$: it lies $120^\circ$ from $+z$ toward $+y$.
 For $\delta=\pi/2$, $(P(z+),P(z-))=(1/2,1/2)$. For $2\pi/3$ the pair is
 $(1/4,3/4)$, and for $\pi$ it is $(0,1)$.
 :::
+
+(check-02)=
+## Before you move on
+
+What changes when you multiply every amplitude by the same phase factor?
+
+Next · [Operators and measurement](ch-03-operators-measurement.md)

@@ -6,7 +6,7 @@ title: Stern–Gerlach Experiments
 
 +++ { "tags": ["no-pdf"] }
 
-[Summary](#review-01-summary) · [Exercises](#review-01-exercises)
+[Learning objectives](#study-check-01-learning) · [Summary](#review-01-summary) · [Exercises](#review-01-exercises) · [Before you move on](#check-01)
 
 +++
 
@@ -16,6 +16,7 @@ title: Stern–Gerlach Experiments
 An intervening measurement along a different axis can prepare a new state that lacks a definite original spin component.
 ```
 
+(study-check-01-learning)=
 ## Learning objectives
 
 After this chapter, you should be able to:
@@ -196,6 +197,7 @@ Quantum theory predicts the probabilities that these frequencies approach
 after many repetitions of the same experiment. It does not, in general,
 predict which exit any one particular atom will take.
 
+(quick-review-1)=
 ## 1.2 Repeatability
 
 Here is the simplest possible follow-up experiment: put a *second*
@@ -914,3 +916,10 @@ above the mean, so it is not especially surprising.
 \alpha=2\cos^{-1}\sqrt{0.64}=2\cos^{-1}(0.8)\approx73.7^\circ.
 ```
 :::
+
+(check-01)=
+## Before you move on
+
+How does inserting a differently oriented analyzer affect a repeated spin measurement?
+
+Next · [States and probability amplitudes](ch-02-states-amplitudes.md)
