@@ -1,5 +1,14 @@
 ---
 title: Modern Quantum Applications
+downloads:
+  - id: ch-12-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-12-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-12-modern-applications.pdf
+    chapter: 12
 ---
 
 # Modern quantum applications

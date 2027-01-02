@@ -1,5 +1,14 @@
 ---
 title: Stern–Gerlach Experiments
+downloads:
+  - id: ch-01-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-01-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-01-stern-gerlach.pdf
+    chapter: 1
 ---
 
 # Stern–Gerlach experiments

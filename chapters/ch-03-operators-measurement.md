@@ -1,5 +1,14 @@
 ---
 title: Operators and Measurement
+downloads:
+  - id: ch-03-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-03-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-03-operators-measurement.pdf
+    chapter: 3
 ---
 
 # Operators and measurement

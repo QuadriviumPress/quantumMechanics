@@ -1,5 +1,14 @@
 ---
 title: Approximation Methods
+downloads:
+  - id: ch-10-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-10-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-10-approximation-methods.pdf
+    chapter: 10
 ---
 
 # Approximation methods

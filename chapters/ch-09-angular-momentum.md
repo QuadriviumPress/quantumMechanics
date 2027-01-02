@@ -1,5 +1,14 @@
 ---
 title: Angular Momentum
+downloads:
+  - id: ch-09-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-09-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-09-angular-momentum.pdf
+    chapter: 9
 ---
 
 # Angular momentum

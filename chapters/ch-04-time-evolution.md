@@ -1,5 +1,14 @@
 ---
 title: Time Evolution
+downloads:
+  - id: ch-04-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-04-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-04-time-evolution.pdf
+    chapter: 4
 ---
 
 # Time evolution

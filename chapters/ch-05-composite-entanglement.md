@@ -1,5 +1,14 @@
 ---
 title: Composite Systems and Entanglement
+downloads:
+  - id: ch-05-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-05-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-05-composite-entanglement.pdf
+    chapter: 5
 ---
 
 # Composite systems and entanglement

@@ -1,5 +1,14 @@
 ---
 title: States and Probability Amplitudes
+downloads:
+  - id: ch-02-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-02-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-02-states-amplitudes.pdf
+    chapter: 2
 ---
 
 # States and probability amplitudes

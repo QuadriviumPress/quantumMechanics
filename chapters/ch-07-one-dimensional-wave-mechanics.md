@@ -1,5 +1,14 @@
 ---
 title: One-Dimensional Wave Mechanics
+downloads:
+  - id: ch-07-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-07-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-07-one-dimensional-wave-mechanics.pdf
+    chapter: 7
 ---
 
 # One-dimensional wave mechanics

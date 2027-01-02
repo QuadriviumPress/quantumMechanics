@@ -1,5 +1,14 @@
 ---
 title: Position and Momentum Representations
+downloads:
+  - id: ch-06-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-06-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-06-position-momentum.pdf
+    chapter: 6
 ---
 
 # Position and momentum representations

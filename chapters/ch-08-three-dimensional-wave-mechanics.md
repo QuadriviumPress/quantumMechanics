@@ -1,5 +1,14 @@
 ---
 title: Three-Dimensional Wave Mechanics
+downloads:
+  - id: ch-08-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-08-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-08-three-dimensional-wave-mechanics.pdf
+    chapter: 8
 ---
 
 # Three-dimensional wave mechanics

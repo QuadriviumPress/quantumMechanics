@@ -1,5 +1,14 @@
 ---
 title: Identical Particles
+downloads:
+  - id: ch-11-pdf
+    title: Download chapter PDF
+exports:
+  - id: ch-11-pdf
+    format: pdf
+    template: ../templates/book
+    output: ../exports/ch-11-identical-particles.pdf
+    chapter: 11
 ---
 
 # Identical particles
